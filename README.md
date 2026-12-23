@@ -6,8 +6,8 @@ Just personal build of <https://github.com/ffmpegwasm/ffmpeg.wasm>, based on v12
 
 - Copied over [original Dockerfile](https://github.com/ffmpegwasm/ffmpeg.wasm/blob/v12.15/Dockerfile) from FFmpeg WASM
 - Upgraded sources:
-  - `emscripten/emsdk@3.1.40` to `5.0.7`
-  - `FFmpeg/FFmpeg@n5.1.4` to `n5.1.10`
+  - `emscripten/emsdk@3.1.40` to `6.0.13`
+  - `FFmpeg/FFmpeg@n5.1.4` to `n5.1.11`
 - Disabled everything, and only enabled x264
   - See [`build-parameters.md`](./build-parameters.md).
 - Use [latest stable x264 from Git repo](https://code.videolan.org/videolan/x264/-/tree/stable?ref_type=heads)
